@@ -1,4 +1,3 @@
-# Simple Unique Calculator Program
 def get_number(prompt):
     while True:
         try:
